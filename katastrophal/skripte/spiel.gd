@@ -141,11 +141,10 @@ func _oberflaeche() -> void:
 	_unten.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_WIDE)
 	_unten.offset_top = -150
 	_unten.add_theme_font_size_override("font_size", 30)
-	_wort.set_anchors_and_offsets_preset(Control.PRESET_CENTER_BOTTOM)
-	_wort.set_anchors_preset(Control.PRESET_BOTTOM_WIDE)
+	_wort.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_WIDE)
 	_wort.offset_top = -480
 	_wort.offset_bottom = -330
-	_wort.add_theme_font_size_override("font_size", 96)
+	_wort.add_theme_font_size_override("font_size", 88)
 	_wort.add_theme_constant_override("outline_size", 28)
 	_wort.add_theme_color_override("font_color", Color("ffc21f"))
 	_wort.modulate.a = 0.0
