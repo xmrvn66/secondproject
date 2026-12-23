@@ -1,0 +1,42 @@
+config_version=5
+
+[application]
+
+config/name="Katastrophal"
+config/version="0.1.0"
+run/main_scene="res://spiel.tscn"
+config/features=PackedStringArray("4.8", "Mobile")
+boot_splash/bg_color=Color(0.106, 0.133, 0.2, 1)
+boot_splash/show_image=false
+config/icon="res://bilder/icon.png"
+
+[display]
+
+window/size/viewport_width=720
+window/size/viewport_height=1440
+window/size/window_width_override=450
+window/size/window_height_override=900
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=1
+
+[gui]
+
+theme/custom_font="res://schrift/LilitaOne-Regular.ttf"
+
+[input_devices]
+
+pointing/emulate_mouse_from_touch=true
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+3d/default_gravity=24.0
+
+[rendering]
+
+renderer/rendering_method="mobile"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.106, 0.133, 0.2, 1)
+lights_and_shadows/directional_shadow/size.mobile=2048
+anti_aliasing/quality/msaa_3d.mobile=1
